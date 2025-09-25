@@ -31,6 +31,9 @@ export function DataTable<TData, TValue>({
     getCoreRowModel: getCoreRowModel(),
   });
 
+  /* Para ver todos los metodos disponibles */
+  //console.log(table);
+
   return (
     <div className="overflow-hidden rounded-md border">
       <Table>
